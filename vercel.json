@@ -1,0 +1,5 @@
+{
+  "redirects": [
+    { "source": "/(.*)", "destination": "https://workingtitle.storylab.tv/single", "permanent": false }
+  ]
+}
