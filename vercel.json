@@ -1,0 +1,5 @@
+{
+  "redirects": [
+    { "source": "/(.*)", "destination": "https://working-title.org/minor-chord", "permanent": false }
+  ]
+}
